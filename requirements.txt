@@ -91,7 +91,7 @@ tqdm==4.67.1
 twilio==9.6.3
 typing-extensions==4.14.0
 typing-inspection==0.4.1
-urllib3==2.4.0
+urllib3==2.6.3
 uvicorn==0.34.3
 videosdk==0.1.0
 videosdk-agents==0.0.14
